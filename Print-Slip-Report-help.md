@@ -1,5 +1,3 @@
-# Print Slip Report help
-
 The Print Slip Report app is equivalent to printing the slip report within Fulfilment > Pick Form Shelf on Alma Pick Up Requested Resources screen. But with this app on the columns you select will print. No more downloading the report into Excel and hiding columns!
 
 
