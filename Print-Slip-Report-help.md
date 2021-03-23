@@ -15,7 +15,7 @@ The Print Slip Report app is equivalent to printing the slip report within Fulfi
 
 1. Sign into Alma. You can choose a location if you want.
 2. Click on the Cloud App Center icon in the top-right of your Alma screen.
-3. Under install apps click Print Slip Report's tile.
+3. Under installed apps click Print Slip Report's tile.
 4. Under library code, enter the code for your library.
 5. Under circulation desk code, enter the code for your circulation desk.
 6. Click on the columns you want to print. The columns with the checkmarks will be included in the print. The columns with empty boxes will be hidden.
