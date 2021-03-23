@@ -39,6 +39,12 @@ Install the app by following the steps under the heading "Getting started".
 
 Your Alma administrator has selected which apps are available to you. Contact your Alma administrator to have the Print Slip Report app made available in your Alma.
 
+### The popup window disappears and I see a message about not being authorised.
+
+Your Alma user needs a circulation desk operator role. Contact your Alma administrator about your Alma roles.
+
+Currently having just a requests operator role doesn't work. This is not correct. See https://github.com/SydneyUniLibrary/print-slip-report/issues/32
+
 ### The popup window disappears and I see a message about valid library codes.
 
 If you entered the name of your library, you need to enter its code instead. The message has the codes your libraries. If you don't know which code to use, contact your Alma administrator.
