@@ -21,8 +21,9 @@ The Print Slip Report app is equivalent to printing the slip report within Fulfi
 6. Click on the columns you want to print. The columns with the checkmarks will be included in the print. The columns with empty boxes will be hidden.
 7. Click the print button.
 8. A window will pop up and after a moment the print slip report will appear.
-9. Change the print options as you need.
-10. Click the print button.
+9. Type ⌘P on macOS or Ctrl+P on Windows.
+10. Change the print options as you need.
+11. Click the print button.
 
 
 ## Troubleshooting
