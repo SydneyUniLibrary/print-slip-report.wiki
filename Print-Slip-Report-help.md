@@ -44,7 +44,7 @@ Your Alma administrator has selected which apps are available to you. Contact yo
 
 Your Alma user needs a circulation desk operator role. Contact your Alma administrator about your Alma roles.
 
-Currently having just a requests operator role doesn't work. This is not correct and will be fixed in the June release of Alma. See https://github.com/SydneyUniLibrary/print-slip-report/issues/32
+Currently having just a requests operator role doesn't work. This is will be fixed in the June release of Alma. See https://github.com/SydneyUniLibrary/print-slip-report/issues/32
 
 ### The popup window disappears and I see a message about valid library codes.
 
